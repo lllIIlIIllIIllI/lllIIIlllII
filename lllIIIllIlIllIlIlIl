@@ -202,7 +202,7 @@ local UNDERCOVER_USERIDS = {
     [1951373781] = true, [1620454470] = true, [557269016] = true, [7004319556] = true, [540014863] = true, [1301544215] = true, -- < WL
     [14687312] = true, [10564599328] = true, [2269629094] = true, -- < WL
     [7372892804] = true, [15526517] = true, [1792384114] = true, [417761021] = true, [213315] = true, [5035211121] = true, -- < Mod WL
-    [3608076465] = true, [3753555] = true, [1460802618] = true, [8024390582] = true, [1652412968] = true -- < Mod WL
+    [3608076465] = true, [3753555] = true, [1460802618] = true, [8024390582] = true, [5510707443] = true, [1652412968] = true -- < Mod WL
 }
 
 -- These IDs are 01 Staff titles only. They are never treated as VF main staff.
